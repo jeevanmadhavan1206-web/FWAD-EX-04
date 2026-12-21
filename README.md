@@ -27,7 +27,8 @@ Add your course schedule using table tag.
 STEP 6
 Execute the program using runserver command.
 
-PROGRAM<!DOCTYPE html>
+PROGRAM
+```<!DOCTYPE html>
 <html> 
 <head>
     <title>Timetable</title>
@@ -131,7 +132,7 @@ PROGRAM<!DOCTYPE html>
          </table>   
     </body>
 </html>
-
+```
 OUTPUT<img width="1047" height="687" alt="image" src="https://github.com/user-attachments/assets/5577ba2c-56bc-44ad-ab14-0273c6b59729" />
 
 
